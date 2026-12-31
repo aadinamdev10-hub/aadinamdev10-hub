@@ -13,10 +13,10 @@
 
 <br>
 
-- 🟢 **Full Stack Developer Intern @ NITTTR Bhopal** *(May 2026 – Jul 2026)* — Built & deployed **4 production Java/MySQL platforms** (2 solo end-to-end, 2 in a team of 2), all **live on NITTTR's internal systems** handling **5,000+ row CSV datasets**, admission records, and dynamic admit cards
+- 🟢 **Full Stack Developer Intern @ NITTTR Bhopal** *(May 2026 – Jul 2026)* : Built & deployed **4 production Java/MySQL platforms** (2 solo end-to-end, 2 in a team of 2), all **live on NITTTR's internal systems** handling **5,000+ row CSV datasets**, admission records, and dynamic admit cards
 - 🛡️ Building **AI-Driven Personal Data Privacy Assistant** with **Spring Boot, Spring AI, Differential Privacy (ε budgets), PostgreSQL & React.js**
 - ✂️ Built **Groomify** (*Spring Boot REST APIs + MySQL + React.js*), a barber discovery & booking platform now moving toward real-world adoption with local barbers
-- 🎓 **B.Tech in Computer Science & Engineering** *(2023 – 2027)* — **Oriental College of Technology, Bhopal**
+- 🎓 **B.Tech in Computer Science & Engineering** *(2023 – 2027)* : **Oriental College of Technology, Bhopal**
 - 📫 Reach me at **aadinamdev7@gmail.com**
 
 <br>
@@ -44,12 +44,12 @@
 
 ## 🏆 Achievements, Leadership & Certifications
 
-- 🚀 Deployed **4 production-grade systems** during internship as a 3rd-year undergraduate — all live on **NITTTR Bhopal** internal systems
+- 🚀 Deployed **4 production-grade systems** during internship as a 3rd-year undergraduate : all live on **NITTTR Bhopal** internal systems
 - 🤝 **Branch Coordinator & NSS**: Coordinated logistics and scheduling for a **50+ member** branch over 2 years
 - 📜 **Certifications**:
-  - **Full Stack Web Development (Java & MySQL)** — *NITTTR Bhopal (Internship Completion Certificate)*
+  - **Full Stack Web Development (Java & MySQL)** : *NITTTR Bhopal (Internship Completion Certificate)*
   - **Core Java Course** — *P-Infowiz*
-  - **Data Analytics Job Simulation** — *Deloitte (via Forage)*
+  - **Data Analytics Job Simulation** : *Deloitte (via Forage)*
   - **Skill Up with Python: Hands-On Data Science & ML Projects** — *LinkedIn Learning (Pearson)*
 
 <br>
