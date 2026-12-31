@@ -48,9 +48,9 @@
 - 🤝 **Branch Coordinator & NSS**: Coordinated logistics and scheduling for a **50+ member** branch over 2 years
 - 📜 **Certifications**:
   - **Full Stack Web Development (Java & MySQL)** : *NITTTR Bhopal (Internship Completion Certificate)*
-  - **Core Java Course** — *P-Infowiz*
+  - **Core Java Course** : *P-Infowiz*
   - **Data Analytics Job Simulation** : *Deloitte (via Forage)*
-  - **Skill Up with Python: Hands-On Data Science & ML Projects** — *LinkedIn Learning (Pearson)*
+  - **Skill Up with Python: Hands-On Data Science & ML Projects** : *LinkedIn Learning (Pearson)*
 
 <br>
 
